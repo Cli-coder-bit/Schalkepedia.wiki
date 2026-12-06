@@ -6,7 +6,7 @@ L'enciclopedia di SCHALKE
 
 🏠 Esplora
 
-- [[Home|Pagina principale]]
+- [[Home]]
 - [[Origine del nome SCHALKE]]
 - [[Funzionalità]]
 - [[Avvertenze]]
