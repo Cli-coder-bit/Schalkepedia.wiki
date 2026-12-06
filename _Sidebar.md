@@ -8,7 +8,7 @@ L'enciclopedia di SCHALKE
 
 - [[Home]]
 - [[Schalke ‐ L' origine del nome]]
-- [[Funzionalità]]
+- [[Cosa puoi fare con Schalke]]
 - [[Avvertenze]]
 
 📚 Documentazione
