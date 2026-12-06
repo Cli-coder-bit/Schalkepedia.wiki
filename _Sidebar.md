@@ -13,7 +13,7 @@ L'enciclopedia di SCHALKE
 
 📚 Documentazione
 
-- [[Guide]]
+- [[Guida]]
 - [[Aggiornamenti]]
 - [[SCHALKE School]]
 
