@@ -7,7 +7,7 @@ L'enciclopedia di SCHALKE
 🏠 Esplora
 
 - [[Home]]
-- [[Origine del nome SCHALKE]]
+- [[Schalke ‐ L' origine del nome]]
 - [[Funzionalità]]
 - [[Avvertenze]]
 
