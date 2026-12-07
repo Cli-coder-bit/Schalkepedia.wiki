@@ -23,4 +23,4 @@ L'enciclopedia di SCHALKE
 
 Un progetto in continua evoluzione.
 
-"Versione Wiki 1.0"
+Versione Wiki 1.0
