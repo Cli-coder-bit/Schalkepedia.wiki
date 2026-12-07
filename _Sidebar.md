@@ -1,26 +1,36 @@
 ⚡ SCHALKEPEDIA
 
-L'enciclopedia di SCHALKE
+<sub>◈ DIGITAL KNOWLEDGE SYSTEM ◈</sub>
+
+"SYSTEM ONLINE" 🟢
 
 ---
 
-🏠 Esplora
+◈ 01 — NAVIGATION
 
-- [[Home]]
-- [[Schalke ‐ L' origine del nome]]
-- [[Cosa puoi fare con Schalke]]
-- [[Avvertenze]]
-
-📚 Documentazione
-
-- [[Guida]]
-- [[Aggiornamenti]]
-- [[SCHALKE School]]
+- 🏠 [[Home|HOME]]
+- ⚡ [[Schalke ‐ L' origine del nome|ORIGINE]]
+- 💠 [[Cosa puoi fare con Schalke|FUNZIONALITÀ]]
+- 🛡️ [[Avvertenze|AVVERTENZE]]
 
 ---
 
-💠 SCHALKE AI
+◈ 02 — DATABASE
 
-Un progetto in continua evoluzione.
+- 📘 [[Guida|USER GUIDE]]
+- 🛰️ [[Aggiornamenti|UPDATE LOG]]
+- 🧠 [[SCHALKE School|SCHALKE SCHOOL]]
 
-Versione Wiki 1.0
+---
+
+◈ 03 — SYSTEM INFO
+
+PROJECT: SCHALKE AI
+
+STATUS: IN DEVELOPMENT
+
+WIKI VERSION: 1.0
+
+---
+
+"◈ END OF TRANSMISSION ◈"
