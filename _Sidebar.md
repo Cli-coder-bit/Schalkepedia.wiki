@@ -8,18 +8,18 @@
 
 ◈ 01 — NAVIGATION
 
-- 🏠 [[Home|HOME]]
-- ⚡ [[Schalke ‐ L' origine del nome|ORIGINE]]
-- 💠 [[Cosa puoi fare con Schalke|FUNZIONALITÀ]]
-- 🛡️ [[Avvertenze|AVVERTENZE]]
+- 🏠 [[Home]]
+- ⚡ [[Schalke ‐ L' origine del nome]]
+- 💠 [[Cosa puoi fare con Schalke]]
+- 🛡️ [[Avvertenze]]
 
 ---
 
 ◈ 02 — DATABASE
 
-- 📘 [[Guida|USER GUIDE]]
-- 🛰️ [[Aggiornamenti|UPDATE LOG]]
-- 🧠 [[SCHALKE School|SCHALKE SCHOOL]]
+- 📘 [[Guida]]
+- 🛰️ [[Aggiornamenti]]
+- 🧠 [[SCHALKE School]]
 
 ---
 
